@@ -1,0 +1,2 @@
+84452ce5c45921fef65a1f3ee51d759fdb92f82550ee11f44a49d874e22f902e  openomsi-modding.skill
+8b56f2f4af2e9f38f89cc900d7d3b20f71db47945fe91206bab4afad610b0fe5  openomsi-modding-pl-en-extended.skill
